@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# build output
+frontend/dist/
+frontend/coverage/
+backend/partsshop
+backend/partsshop.exe
+backend/cover.out
+
+# local configuration
+.env
+backend/.env
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
