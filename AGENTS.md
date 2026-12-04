@@ -26,6 +26,6 @@ Go is installed at `C:\Program Files\Go\bin` in this environment but may not be 
 - UI is Russian-language; keep new user-facing strings Russian and consistent with existing tone.
 - TypeScript is strict (`tsconfig.json`); tests live next to the code as `*.test.ts(x)` and mock `src/api.ts` with `vi.mock`.
 
-## Do not touch
+## Repository layout
 
-- `.github/workflows/hexlet-check.yml` — generated, runs the Hexlet project check on every push; the repository must keep its name.
+- This repository contains only the application. The Hexlet project check (`hexlet-check.yml`) and its generated files live in a separate repository, `ai-for-developers-project-386`; do not copy them here.

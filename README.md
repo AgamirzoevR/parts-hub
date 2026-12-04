@@ -1,7 +1,5 @@
 # PartsHub — интернет-магазин запчастей для телефонов
 
-[![hexlet-check](https://github.com/AgamirzoevR/ai-for-developers-project-386/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/AgamirzoevR/ai-for-developers-project-386/actions)
-
 Учебный проект Хекслета: https://ru.hexlet.io/programs/ai-for-developers
 
 Демо-магазин запчастей для мобильных телефонов: дисплеи, материнские платы, разъёмы, аккумуляторы, камеры и инструменты.
@@ -126,15 +124,6 @@ curl -X POST http://localhost:8080/api/orders \
 3. В корзине проверьте состав и сумму, затем нажмите «Оформить заказ».
 4. Заполните имя, телефон и адрес — заказ сохранится в PostgreSQL, остаток уменьшится.
 5. Номер заказа сохранится в браузере, его можно открыть в разделе «Заказы» или по прямой ссылке.
-
----
-
-<details>
-<summary>Автоматические тесты Хекслета</summary>
-
-Тесты запускаются на каждый коммит. За запуск отвечает файл `.github/workflows/hexlet-check.yml` — не удаляйте и не переименовывайте ни его, ни репозиторий.
-
-</details>
 
 ## О Хекслете
 
